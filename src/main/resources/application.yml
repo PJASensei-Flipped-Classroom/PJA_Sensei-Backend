@@ -9,6 +9,11 @@ spring:
       resourceserver:
         jwt:
           issuer-uri: ${COGNITO_ISSUER_URI}
+  datasource:
+    url: jdbc:postgresql://postgres:5432/mydatabase
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
 ai-properties:
     ai-url: ${AI_URL:http://localhost:8000}
 management:
